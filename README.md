@@ -121,8 +121,7 @@ servico = {"codigo", "placa", "descricao", "valor","data_entrada", "status", "da
 
 ## Integrantes
 
-- [<img src="https://github.com/geovanestumpf-hash.png" width="80" alt="Foto de Nome">](https://github.com/geovanestumpf-hash) **Geovane**
-- [<img src="https://github.com/MatheusdaSSantos.png" width="80" alt="Foto de Nome 2">](https://github.com/MatheusdaSSantos) **Matheus**
-- [<img src="https://github.com/pauloczarjr.png" width="80" alt="Foto de Nome 3">](https://github.com/pauloczarjr) **Paulo**
-- [<img src="https://github.com/vwatkins89.png" width="80" alt="Foto de Nome 4">](https://github.com/vwatkins89) **Victor**
-- [<img src="https://github.com/YanYMO.png" width="80" alt="Foto de Nome 5">](https://github.com/YanYMO) **Yan**
+| [![Geovane](https://github.com/geovanestumpf-hash.png?size=120)](https://github.com/geovanestumpf-hash) | [![Matheus](https://github.com/MatheusdaSSantos.png?size=120)](https://github.com/MatheusdaSSantos) | [![Paulo](https://github.com/pauloczarjr.png?size=120)](https://github.com/pauloczarjr) | [![Victor](https://github.com/vwatkins89.png?size=120)](https://github.com/vwatkins89) | [![Yan](https://github.com/YanYMO.png?size=120)](https://github.com/YanYMO) |
+| :---: | :---: | :---: | :---: | :---: |
+| **Geovane** | **Matheus** | **Paulo** | **Victor** | **Yan** |
+| [@geovanestumpf-hash](https://github.com/geovanestumpf-hash) | [@MatheusdaSSantos](https://github.com/MatheusdaSSantos) | [@pauloczarjr](https://github.com/pauloczarjr) | [@vwatkins89](https://github.com/vwatkins89) | [@YanYMO](https://github.com/YanYMO) |
