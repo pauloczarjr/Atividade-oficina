@@ -17,7 +17,7 @@ Atividade prática em grupo da unidade curricular **Fundamentos de Dados e Lógi
 
 ## Requisitos
 
-- Python 3.8 ou superior
+- Python 3.13 ou superior
 - Nenhuma biblioteca externa (apenas módulos da biblioteca padrão: `json`, `csv`, `datetime`)
 
 ## Como executar
