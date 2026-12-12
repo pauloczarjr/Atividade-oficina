@@ -89,16 +89,3 @@ def valor_andamento_e_finalizado():
             ]:
                 valor_finalizado += float(servicos[i + 1]['valor'])
     return valor_andamento, valor_finalizado
-
-
-finalizar_servico(1)
-finalizar_servico(2)
-finalizar_servico(3)
-finalizar_servico(4)
-finalizar_servico(1)
-finalizar_servico(7)
-finalizar_servico("8")
-finalizar_servico('a')
-finalizar_servico('b')
-
-faturamento()
