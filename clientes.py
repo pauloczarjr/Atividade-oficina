@@ -14,7 +14,7 @@ def cadastrar_cliente():
     def nome():
         while True:
             try:
-                nome = str(input("Digite o nome do cliente: "))
+                nome = str(input("Digite o nome do cliente: ")).strip()
             except ValueError:
                 print("Nome inválido!")
                 continue
@@ -41,7 +41,7 @@ def cadastrar_cliente():
 
     def cpf():
         while True:
-            cpf = input("Digite o CPF sem pontos: ")
+            cpf = input("Digite o CPF sem pontos: ").strip()
 
             if not cpf.isdigit() or len(cpf) != tamanho_cpf:
                 print("CPF inválido!")
