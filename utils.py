@@ -28,5 +28,12 @@ def buscar_servico_por_codigo(codigo):
     return None
 
 
+def buscar_cliente_por_cpf(cpf):
+    for cliente in estado["clientes"]:
+        if cliente["cpf"] == cpf:
+            return cliente
+    return None
+
+
 def data_atual():
     return datetime.now().strftime(formato_data)
