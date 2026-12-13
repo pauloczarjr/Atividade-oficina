@@ -1,11 +1,10 @@
 import pandas as pd
 
 from dados import estado, servicos, status_andamento, status_finalizado
-from utils import data_atual
+from utils import buscar_servico_por_codigo, data_atual
 
 
 def finalizar_servico():
-    lista = estado["servicos"] or []
     while True:
         try:
             codigo = int(
@@ -22,11 +21,8 @@ def finalizar_servico():
             print("Saindo...")
             break
 
-        servico = None
-        for item in lista:
-            if item["codigo"] == codigo:
-                servico = item
-                break
+        servico = buscar_servico_por_codigo(codigo)
+
         if servico is None:
             print(
                 "O código de serviço não foi encontrado ou não existe, "
@@ -40,7 +36,7 @@ def finalizar_servico():
             servico.update(
                 {
                     "status": status_finalizado,
-                    "data": data_atual(),
+                    "data_conclusao": data_atual(),
                 }
             )
             print("Serviço finalizado com sucesso!")
