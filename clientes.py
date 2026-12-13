@@ -65,6 +65,3 @@ def cadastrar_cliente():
     cliente = {"codigo": codigo, "nome": nome, "telefone": telefone, "cpf": cpf}
     estado["clientes"].append(cliente)
     print(f"Cliente cadastrado com sucesso! Código: {codigo}")
-
-
-cadastrar_cliente()

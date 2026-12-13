@@ -72,7 +72,7 @@ def faturamento():
             ],
         }
     )
-    print("\n=========== Faturamento total ===========")
+    print("\n========== Faturamento total ===========")
     print(resumo.to_string(index=False))
 
 
@@ -103,6 +103,3 @@ def valor_andamento_e_finalizado():
             ):
                 valor_finalizado += float(servicos[i + 1]["valor"])
     return valor_andamento, valor_finalizado
-
-
-finalizar_servico()

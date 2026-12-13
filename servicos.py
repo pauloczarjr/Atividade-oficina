@@ -1,9 +1,9 @@
-'''Pessoa 3 - Serviços - Paulo**
+"""Pessoa 3 - Serviços - Paulo**
 • `registrar_servico()`: pede a placa, verifica se o veículo existe, mostra os serviços disponíveis e registra com código único, valor, data de entrada e status "Em andamento"
 • `consultar_servicos()`: pede a placa e mostra dados do veículo, código, descrição, data de entrada, valor e situação
-• Um veículo pode ter vários serviços'''
+• Um veículo pode ter vários serviços"""
 
-'''Fluxo lógico de registrar_servico()
+"""Fluxo lógico de registrar_servico()
 1. Identificar o veículo
 
    Solicitar a placa e procurar o veículo no cadastro.
@@ -21,7 +21,7 @@
    Reunir código único, placa, descrição, valor, data e status.
 6. Armazenar o registro
 
-   Adicionar o novo serviço à lista de serviços.'''
+   Adicionar o novo serviço à lista de serviços."""
 
 from datetime import datetime
 
@@ -41,18 +41,18 @@ def registrar_servico():
 
     veiculo = buscar_veiculo_por_placa(placa)
 
-
     if veiculo == None:
         print("Veículo não cadastrado!")
         return
-
 
     print("\n" + "=" * 50)
     print("\033[1;33mSERVIÇOS DISPONÍVEIS\033[m")
     print("=" * 50)
 
     for codigo, dados_servico in servicos.items():
-        print(f"{codigo} - {dados_servico['descricao']} - R$ {dados_servico['valor']:.2f}")
+        print(
+            f"{codigo} - {dados_servico['descricao']} - R$ {dados_servico['valor']:.2f}"
+        )
 
     try:
         opcao = int(input("\nEscolha o serviço desejado: "))
@@ -74,7 +74,7 @@ def registrar_servico():
         "valor": servico_escolhido["valor"],
         "data_entrada": datetime.now().strftime(formato_data),
         "status": status_andamento,
-        "data_conclusao": None
+        "data_conclusao": None,
     }
 
     estado["servicos"].append(novo_servico)
@@ -92,8 +92,6 @@ def registrar_servico():
     print(f"Status: {novo_servico['status']}")
 
 
-
-
 def consultar_servicos():
 
     placa = input("Insira a placa do veículo: ")
@@ -105,13 +103,12 @@ def consultar_servicos():
 
     veiculo = buscar_veiculo_por_placa(placa)
 
-
     if veiculo == None:
         print("Veículo não cadastrado!")
         return
 
     print("\n" + "=" * 50)
-    print("\033[1;32mDADOS DO VEÍCULO\033[m]")
+    print("\033[1;32mDADOS DO VEÍCULO\033[m")
     print("=" * 50)
     print()
     print(f"Placa: {veiculo['placa']}")
@@ -126,7 +123,7 @@ def consultar_servicos():
             encontrou_servico = True
 
             print("\n" + "=" * 50)
-            print("\033[1;32mDADOS DO SERVIÇO\033[m]")
+            print("\033[1;32mDADOS DO SERVIÇO\033[m")
             print("=" * 50)
             print()
             print(f"Código: {servico['codigo']}")
@@ -137,10 +134,3 @@ def consultar_servicos():
 
     if not encontrou_servico:
         print("\nNenhum serviço registrado para este veículo.")
-
-
-
-
-
-
-

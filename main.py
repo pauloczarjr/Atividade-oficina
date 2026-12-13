@@ -1,5 +1,5 @@
 from clientes import cadastrar_cliente
-from veiculos import cadastrar_veiculo
+from veiculos import cadastro_veiculo
 from servicos import registrar_servico, consultar_servicos
 from finalizacao import finalizar_servico, faturamento
 from listagem import listar_veiculos
@@ -45,7 +45,7 @@ def main():
         if opcao == "1":
             cadastrar_cliente()
         elif opcao == "2":
-            cadastrar_veiculo()
+            cadastro_veiculo()
         elif opcao == "3":
             registrar_servico()
         elif opcao == "4":
