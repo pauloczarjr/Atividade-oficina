@@ -53,8 +53,8 @@ def cadastrar_cliente():
                 return cpf
 
     def codigo():
+        estado["proximo_codigo_cliente"] +=1
         codigo = estado["proximo_codigo_cliente"]
-        codigo += 1
         return codigo
 
     codigo = codigo()

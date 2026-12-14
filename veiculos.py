@@ -6,8 +6,8 @@ from utils import buscar_cliente_por_codigo, normalizar_placa
 def cadastro_veiculo():
 
     def cod_veiculo():  # Gera o código do veículo.
+        estado["proximo_codigo_veiculo"] += 1
         cod_veiculo = estado["proximo_codigo_veiculo"]
-        cod_veiculo += 1
         return cod_veiculo
 
     def cliente():  # Pesquisa o cliente e retorna o código dele.
@@ -39,7 +39,7 @@ def cadastro_veiculo():
                     "Erro: a placa foi digitada com dígitos a mais. Use apenas 7 dígitos."
                 )
 
-            if any(p["veiculos"] == placa for p in estado["veiculos"]):
+            if any(p["placa"] == placa for p in estado["veiculos"]):
                 print("Placa já cadastrada na base de dados!")
             else:
                 return placa
