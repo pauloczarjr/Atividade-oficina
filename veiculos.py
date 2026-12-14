@@ -1,18 +1,13 @@
-"""
-2. `cadastrar_veiculo()`: código automático, cliente precisa existir, placa não pode repetir,
-validar o ano
-3. Um cliente pode ter vários veículos
-"""
-
 from dados import ano_maximo, ano_minimo, estado
-from utils import buscar_cliente_por_codigo
+from utils import buscar_cliente_por_codigo, normalizar_placa
+
 
 
 def cadastro_veiculo():
 
     def cod_veiculo():  # Gera o código do veículo.
+        estado["proximo_codigo_veiculo"] += 1
         cod_veiculo = estado["proximo_codigo_veiculo"]
-        cod_veiculo += 1
         return cod_veiculo
 
     def cliente():  # Pesquisa o cliente e retorna o código dele.
@@ -32,7 +27,7 @@ def cadastro_veiculo():
         while True:
             try:
                 placa = input("Digite a placa do veículo: ")
-
+                placa = normalizar_placa(placa)
                 if len(placa) != 7:
                     raise ValueError(
                         "Você digitou quantidade de dígitos diferente de 7."
@@ -44,7 +39,7 @@ def cadastro_veiculo():
                     "Erro: a placa foi digitada com dígitos a mais. Use apenas 7 dígitos."
                 )
 
-            if any(p["veiculos"] == placa for p in estado["veiculos"]):
+            if any(p["placa"] == placa for p in estado["veiculos"]):
                 print("Placa já cadastrada na base de dados!")
             else:
                 return placa
@@ -76,7 +71,7 @@ def cadastro_veiculo():
     ano = ano()
 
     veiculo = {
-        "cod_veiculo": cod_veiculo,
+        "codigo": cod_veiculo,
         "codigo_cliente": cod_cliente,
         "marca": marca,
         "modelo": modelo,
@@ -86,6 +81,3 @@ def cadastro_veiculo():
     estado["veiculos"].append(veiculo)
 
     print(f"Veículo cadastrado com sucesso! Código: {cod_veiculo}")
-
-
-cadastro_veiculo()
