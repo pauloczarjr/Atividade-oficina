@@ -90,16 +90,12 @@ def quantidade_andamento_e_finalizados():
 def valor_andamento_e_finalizado():
     valor_andamento = 0.0
     valor_finalizado = 0.0
-    for s in estado["servicos"]:
-        for i in range(len(servicos)):
-            if (
-                s["status"] == status_andamento
-                and s["descricao"] == servicos[i + 1]["descricao"]
-            ):
-                valor_andamento += float(servicos[i + 1]["valor"])
-            elif (
-                s["status"] == status_finalizado
-                and s["descricao"] == servicos[i + 1]["descricao"]
-            ):
-                valor_finalizado += float(servicos[i + 1]["valor"])
+    for servico in estado["servicos"]:
+        if servico["status"] == status_andamento:
+            valor_andamento += float(servico["valor"])
+
+        elif servico["status"] == status_finalizado:
+            valor_finalizado += float(servico["valor"])
+
     return valor_andamento, valor_finalizado
+
