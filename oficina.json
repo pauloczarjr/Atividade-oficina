@@ -1,0 +1,71 @@
+{
+    "clientes": [
+        {
+            "codigo": 2,
+            "nome": "Victor",
+            "telefone": 21979526012,
+            "cpf": "13501602707"
+        },
+        {
+            "codigo": 3,
+            "nome": "Joao Silva",
+            "telefone": "21999999999",
+            "cpf": "12345678901"
+        },
+        {
+            "codigo": 4,
+            "nome": "Maria Souza",
+            "telefone": "21888888888",
+            "cpf": "98765432100"
+        }
+    ],
+    "veiculos": [
+        {
+            "codigo": 2,
+            "codigo_cliente": 2,
+            "marca": "Honda",
+            "modelo": "Civic",
+            "ano": 2015,
+            "placa": "LRW4122"
+        },
+        {
+            "codigo": 3,
+            "codigo_cliente": 3,
+            "marca": "Ford",
+            "modelo": "Ka",
+            "ano": 2020,
+            "placa": "ABC1234"
+        },
+        {
+            "codigo": 4,
+            "codigo_cliente": 4,
+            "marca": "Chevrolet",
+            "modelo": "Onix",
+            "ano": 2022,
+            "placa": "DEF5678"
+        }
+    ],
+    "servicos": [
+        {
+            "codigo": 1,
+            "placa": "ABC1234",
+            "descricao": "Troca de oleo",
+            "valor": 150.0,
+            "data_entrada": "10/12/2026",
+            "status": "Em andamento",
+            "data_conclusao": null
+        },
+        {
+            "codigo": 2,
+            "placa": "DEF5678",
+            "descricao": "Revisao completa",
+            "valor": 450.0,
+            "data_entrada": "11/12/2026",
+            "status": "Finalizado",
+            "data_conclusao": "12/12/2026"
+        }
+    ],
+    "proximo_codigo_cliente": 5,
+    "proximo_codigo_veiculo": 5,
+    "proximo_codigo_servico": 3
+}
