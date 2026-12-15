@@ -25,8 +25,7 @@
 
 from datetime import datetime
 
-from dados import estado, servicos, status_andamento, formato_data, msg_sem_veiculos
-
+from dados import estado, formato_data, msg_sem_veiculos, servicos, status_andamento
 from utils import buscar_veiculo_por_placa, normalizar_placa
 
 

@@ -2,7 +2,6 @@ from dados import ano_maximo, ano_minimo, estado
 from utils import buscar_cliente_por_codigo, normalizar_placa
 
 
-
 def cadastro_veiculo():
 
     def cod_veiculo():  # Gera o código do veículo.

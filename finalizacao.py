@@ -1,6 +1,6 @@
 import pandas as pd
 
-from dados import estado, servicos, status_andamento, status_finalizado
+from dados import estado, status_andamento, status_finalizado
 from utils import buscar_servico_por_codigo, data_atual
 
 
@@ -98,4 +98,3 @@ def valor_andamento_e_finalizado():
             valor_finalizado += float(servico["valor"])
 
     return valor_andamento, valor_finalizado
-

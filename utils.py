@@ -1,5 +1,6 @@
-from dados import estado, formato_data
 from datetime import datetime
+
+from dados import estado, formato_data
 
 
 def normalizar_placa(placa):

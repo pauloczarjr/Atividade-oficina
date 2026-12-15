@@ -3,20 +3,20 @@ import json
 import os
 
 from dados import (
-    estado,
-    arquivo_json,
-    tamanho_cpf,
-    tamanho_placa,
-    ano_minimo,
     ano_maximo,
+    ano_minimo,
+    arquivo_json,
+    estado,
     status_andamento,
     status_finalizado,
+    tamanho_cpf,
+    tamanho_placa,
 )
 from utils import (
     buscar_cliente_por_cpf,
     buscar_veiculo_por_placa,
-    normalizar_placa,
     data_atual,
+    normalizar_placa,
 )
 
 # json
@@ -59,8 +59,7 @@ def recalcular_proximos_codigos():
     ):
         maior = 0
         for item in estado[lista]:
-            if item["codigo"] > maior:
-                maior = item["codigo"]
+            maior = max(maior, item["codigo"])
         estado[f"proximo_codigo_{chave}"] = maior + 1
 
 

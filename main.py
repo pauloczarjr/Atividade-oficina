@@ -1,9 +1,9 @@
+from arquivos import carregar_csv, carregar_json, salvar_json
 from clientes import cadastrar_cliente
-from veiculos import cadastro_veiculo
-from servicos import registrar_servico, consultar_servicos
-from finalizacao import finalizar_servico, faturamento
+from finalizacao import faturamento, finalizar_servico
 from listagem import listar_veiculos
-from arquivos import salvar_json, carregar_json, carregar_csv
+from servicos import consultar_servicos, registrar_servico
+from veiculos import cadastro_veiculo
 
 
 def exibir_menu():
